@@ -146,7 +146,7 @@ Tối nay, bạn sẽ rủ ai đi cùng?
 
 ## Caption cho Reels
 
-Ăn xong, thử đứng dậy đi cùng nhau 5–10 phút nhé. Đi thong thả thôi, vừa sức mình. Nếu có bệnh nền thì hỏi bác sĩ trước. Tối nay bạn rủ ai đi cùng?
+Ăn xong, thử đứng dậy đi cùng nhau 5–10 phút nhé. Đi thong thả thôi, vừa sức mình. Tối nay bạn rủ ai đi cùng?
 
 ## Hashtag
 
