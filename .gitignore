@@ -1,0 +1,21 @@
+# Khóa và mật khẩu
+.env
+.env.*
+*.key
+*.pem
+
+# Video, âm thanh lớn
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+
+# Tệp rác
+node_modules/
+__pycache__/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+~$*
