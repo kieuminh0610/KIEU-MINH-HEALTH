@@ -4,13 +4,14 @@ Một video dọc 1080x1920, dài 60 giây, dùng cho cả ba nền tảng. Mỗ
 
 ## Các bước
 
-1. **Nội dung:** chọn chủ đề, kiểm chứng nguồn, viết bài.
-2. **Bài hát:** viết lời, chọn kiểu nhạc cho từng đoạn trong `bai-hat.json`.
-3. **Hình:** vẽ cảnh trong `canh.js`, chuyển cảnh theo nhịp nhạc.
-4. **Dựng:** `python3 khung/lam_video.py <thư mục video>`
-5. **Kiểm tra:** `python3 khung/kiem_tra.py <thư mục video>`
-6. **Duyệt:** chủ kênh xem video và ba lời đăng rồi mới ghi duyệt. Sửa bất cứ gì sau đó thì phải duyệt lại.
-7. **Đăng:** qua Buffer, lên ba kênh.
+1. **Bối cảnh:** đọc `ghi-chu/` và `noi-dung/NHAT_KY.md` trong repo này; xong việc thì ghi kết quả và điều cần nhớ trở lại đó.
+2. **Nội dung:** chọn chủ đề, kiểm chứng nguồn, viết bài.
+3. **Bài hát:** viết lời, chọn kiểu nhạc cho từng đoạn trong `bai-hat.json`.
+4. **Hình:** vẽ cảnh trong `canh.js`, chuyển cảnh theo nhịp nhạc.
+5. **Dựng:** `python3 khung/lam_video.py <thư mục video>`
+6. **Kiểm tra:** `python3 khung/kiem_tra.py <thư mục video>`
+7. **Duyệt:** chủ kênh xem video và ba lời đăng rồi mới ghi duyệt. Sửa bất cứ gì sau đó thì phải duyệt lại.
+8. **Đăng:** qua Buffer, lên ba kênh.
 
 ## Ba kiểu nhạc
 
