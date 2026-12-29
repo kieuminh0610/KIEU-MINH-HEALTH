@@ -1,0 +1,9 @@
+{
+  "name": "quy-trinh-video-suc-khoe",
+  "private": true,
+  "description": "Khung dựng video dọc 1080x1920 theo nhạc",
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^6.0.1",
+    "@fontsource/lora": "^6.0.1"
+  }
+}

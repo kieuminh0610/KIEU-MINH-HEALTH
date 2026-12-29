@@ -19,3 +19,6 @@ desktop.ini
 .DS_Store
 *.tmp
 ~$*
+
+# Kết quả dựng video
+xuat/
