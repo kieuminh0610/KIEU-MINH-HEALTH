@@ -1,6 +1,6 @@
 # Ghi chú: đi bộ nhẹ sau bữa ăn
 
-Cập nhật: 2026-12-29. Trạng thái: **bản nháp, chưa duyệt, chưa đăng**.
+Cập nhật: 2026-12-29. Trạng thái: **bài viết đã duyệt ngày 29/12/2026; video chưa duyệt; chưa đăng**.
 
 ## Đã quyết
 
@@ -17,5 +17,5 @@ Cập nhật: 2026-12-29. Trạng thái: **bản nháp, chưa duyệt, chưa đ�
 
 ## Còn chờ
 
-- Duyệt bài viết và nghe thử giai điệu.
-- Giọng hát cho video.
+- Bài hát tạo bằng Suno, gói trả phí để có quyền thương mại.
+- Duyệt video sau khi ghép bài hát.
