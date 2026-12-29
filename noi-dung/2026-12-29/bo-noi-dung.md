@@ -29,13 +29,13 @@ Bạn có thể bắt đầu thế này:
 
 Bộ Y tế khuyến nghị người trưởng thành vận động cường độ vừa 150–300 phút mỗi tuần. Muốn góp vào con số ấy, bạn đi nhanh hơn một chút.
 
-Vài lưu ý: nếu bạn đang dùng insulin hoặc thuốc hạ đường huyết, có bệnh tim hay dễ té ngã, hãy hỏi bác sĩ trước. Đi bộ không thay thuốc, đừng tự ý ngừng điều trị. Chóng mặt thì dừng lại nghỉ. Đau ngực hoặc khó thở đột ngột thì dừng ngay và gọi 115.
+Vài lưu ý: nếu bạn có bệnh nền hay dễ té ngã, hãy hỏi bác sĩ trước. Đi bộ là thói quen tốt, không thay cho việc khám và điều trị. Chóng mặt thì dừng lại nghỉ. Đau ngực hoặc khó thở đột ngột thì dừng ngay và gọi 115.
 
 Hiểu cơ thể, sống thuận tự nhiên đôi khi chỉ là vậy: ăn xong, đứng dậy, đi cùng nhau một đoạn.
 
 Tối nay, bạn sẽ rủ ai đi cùng?
 
-*(297 từ)*
+*(292 từ)*
 
 ## Lời đọc Reels
 
@@ -51,7 +51,7 @@ Vài nghiên cứu nhỏ cho thấy, đi bộ sớm sau khi ăn giúp đường 
 
 Không cần nhanh, không cần xa. Năm, mười phút quanh nhà đã là một khởi đầu.
 
-Bạn đang dùng thuốc tiểu đường? Hãy hỏi bác sĩ trước. Đi bộ không thay thuốc.
+Nếu có bệnh nền, bạn nhớ hỏi bác sĩ trước nhé. Mệt thì mình nghỉ chân.
 
 Nếu đau ngực, khó thở đột ngột, dừng lại và gọi một một năm.
 
@@ -68,7 +68,7 @@ Khung dọc 9:16. Nhạc nền: đàn mộc nhẹ, âm lượng nhỏ, chỉ dù
 | 3 | 10,0–15,5 | Cận cảnh đôi chân mang dép đi bước đầu tiên ra hiên nhà. | Khi mình đi bộ, cơ bắp lấy đường từ máu để làm năng lượng. | Cơ bắp dùng đường làm năng lượng |
 | 4 | 15,5–24,4 | Hai đường cong đặt cạnh nhau: ngồi yên và đi bộ. Ghi rõ là hình minh họa. | Vài nghiên cứu nhỏ cho thấy, đi bộ sớm sau khi ăn giúp đường huyết tăng ít hơn so với không vận động. | Tăng ít hơn so với không vận động (hình minh họa, nghiên cứu còn nhỏ) |
 | 5 | 24,4–30,7 | Hai vợ chồng trung niên đi thong thả trong hẻm nhỏ có cây xanh. | Không cần nhanh, không cần xa. Năm, mười phút quanh nhà đã là một khởi đầu. | 5–10 phút là một khởi đầu |
-| 6 | 30,7–37,0 | Sổ tay, ly nước và hộp thuốc không nhãn trên bàn gỗ. | Bạn đang dùng thuốc tiểu đường? Hãy hỏi bác sĩ trước. Đi bộ không thay thuốc. | Hỏi bác sĩ trước. Không tự ngừng thuốc. |
+| 6 | 30,7–37,0 | Sổ tay, ly nước và chậu cây nhỏ trên bàn gỗ. | Nếu có bệnh nền, bạn nhớ hỏi bác sĩ trước nhé. Mệt thì mình nghỉ chân. | Có bệnh nền? Hỏi bác sĩ trước nhé. |
 | 7 | 37,0–42,6 | Nền xanh ngọc trơn, chữ lớn, giữ yên cho dễ đọc. | Nếu đau ngực, khó thở đột ngột, dừng lại và gọi một một năm. | Đau ngực, khó thở đột ngột: gọi 115 |
 | 8 | 42,6–48,5 | Gia đình ba thế hệ đi bộ dưới hàng cây, máy quay lùi xa dần. | Hiểu cơ thể, sống thuận tự nhiên. Tối nay, bạn sẽ rủ ai đi cùng? | Hiểu cơ thể – Sống thuận tự nhiên |
 
@@ -81,7 +81,7 @@ Prompt viết bằng tiếng Anh để công cụ tạo ảnh hiểu tốt hơn.
 3. **Bước chân đầu tiên.** Low angle close-up of feet in simple sandals stepping onto a tiled porch at dusk, soft motion, potted green plants, vertical 9:16, soft natural light, jade green accent color, warm realistic illustration style, no text, no logo, no recognizable real person.
 4. **Hai lựa chọn.** Split composition, left side an empty armchair in a living room, right side a quiet tree-lined alley at dusk, balanced and calm, empty space at the top for text, vertical 9:16, soft natural light, jade green accent color, warm realistic illustration style, no text, no logo, no recognizable real person.
 5. **Đi cùng nhau.** A middle-aged Vietnamese couple strolling side by side in a small green Saigon alley at dusk, seen from behind, relaxed posture, vertical 9:16, soft natural light, jade green accent color, warm realistic illustration style, no text, no logo, no recognizable real person.
-6. **Hỏi bác sĩ trước.** A notebook, a glass of water and an unlabeled pill box on a wooden table, soft morning light, no brand names, vertical 9:16, soft natural light, jade green accent color, warm realistic illustration style, no text, no logo, no recognizable real person.
+6. **Hỏi bác sĩ trước.** A notebook, a glass of water and a small potted plant on a wooden table, soft morning light, no brand names, vertical 9:16, soft natural light, jade green accent color, warm realistic illustration style, no text, no logo, no recognizable real person.
 7. **Nền lưu ý an toàn.** Plain soft jade green background with subtle paper texture, large empty center area for text, vertical 9:16, soft natural light, jade green accent color, warm realistic illustration style, no text, no logo, no recognizable real person.
 8. **Cả nhà cùng đi.** Three-generation Vietnamese family walking together under trees at golden hour, wide shot, seen from behind, peaceful mood, vertical 9:16, soft natural light, jade green accent color, warm realistic illustration style, no text, no logo, no recognizable real person.
 
@@ -126,12 +126,12 @@ Năm, mười phút quanh nhà
 
 8
 00:00:30,714 --> 00:00:34,714
-Bạn đang dùng thuốc tiểu đường?
-Hãy hỏi bác sĩ trước.
+Nếu có bệnh nền,
+bạn nhớ hỏi bác sĩ trước nhé.
 
 9
 00:00:34,764 --> 00:00:36,582
-Đi bộ không thay thuốc.
+Mệt thì mình nghỉ chân.
 
 10
 00:00:37,032 --> 00:00:42,123
@@ -146,7 +146,7 @@ Tối nay, bạn sẽ rủ ai đi cùng?
 
 ## Caption cho Reels
 
-Ăn xong, thử đứng dậy đi cùng nhau 5–10 phút nhé. Đi thong thả thôi, vừa sức mình. Đang dùng thuốc tiểu đường hoặc có bệnh tim thì hỏi bác sĩ trước, và đừng tự ý ngừng thuốc. Tối nay bạn rủ ai đi cùng?
+Ăn xong, thử đứng dậy đi cùng nhau 5–10 phút nhé. Đi thong thả thôi, vừa sức mình. Nếu có bệnh nền thì hỏi bác sĩ trước. Tối nay bạn rủ ai đi cùng?
 
 ## Hashtag
 
@@ -160,7 +160,7 @@ A là hướng dẫn đáng tin cậy, B là bằng chứng còn hạn chế, C 
 |---|---|---|---|
 | Vận động sớm sau ăn giúp đường huyết tăng ít hơn so với không vận động | [Engeroff và cộng sự, tổng quan hệ thống, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10036272/) | B | 8 thử nghiệm, 116 người (47 người có tiểu đường típ 2), nguy cơ sai lệch cao, chỉ đo tác dụng trước mắt |
 | Đi bộ nhẹ chen giữa lúc ngồi lâu làm giảm đường huyết sau ăn | [Buffey và cộng sự, tổng quan hệ thống, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9325803/) | B | Ít nghiên cứu, làm trong phòng thí nghiệm, đi 2–5 phút lặp lại nhiều lần. Nguồn bổ sung, không nêu trong bài |
-| Cơ bắp lấy đường từ máu làm năng lượng khi vận động; người dùng insulin hoặc thuốc kích thích tiết insulin có nguy cơ hạ đường huyết | [Hiệp hội Đái tháo đường Hoa Kỳ](https://diabetes.org/health-wellness/fitness/blood-glucose-and-exercise) | A | Cần bác sĩ điều chỉnh cho từng người |
+| Cơ bắp lấy đường từ máu làm năng lượng khi vận động | [Hiệp hội Đái tháo đường Hoa Kỳ](https://diabetes.org/health-wellness/fitness/blood-glucose-and-exercise) | A | Nguồn giải thích cơ chế chung |
 | Người trưởng thành nên vận động cường độ vừa 150–300 phút mỗi tuần; đau ngực, khó thở, chóng mặt phải dừng tập | [Cẩm nang của Cục Phòng bệnh, Bộ Y tế, 7/2026](https://viendinhduong.vn/storage/app/uploads/public/2026/07/17/2_qd_cuc_pb_ban_hanh_cam_nang_hd_h_tl_fnsigned.pdf) | A | Đi thong thả chưa chắc đạt cường độ vừa. Cẩm nang không nói riêng về đi bộ sau ăn |
 | Người lớn cần ít nhất 150 phút vận động cường độ vừa mỗi tuần | [Tổ chức Y tế Thế giới (WHO)](https://www.who.int/initiatives/behealthy/physical-activity) | A | Khuyến nghị chung, cần điều chỉnh theo sức khỏe |
 | Bắt đầu 5–10 phút, rủ người nhà, trời mưa thì làm việc nhà | Gợi ý của người soạn | C | Chưa có nghiên cứu kiểm chứng đúng mức 5–10 phút này |
