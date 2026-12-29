@@ -1,0 +1,8 @@
+# Nhật ký chủ đề
+
+Đọc trước khi chọn chủ đề mới để tránh trùng. Mỗi bộ nội dung một dòng, mới nhất ở trên.
+Trạng thái: BẢN NHÁP, ĐÃ DUYỆT (chỉ chủ kênh đặt), ĐÃ ĐĂNG.
+
+| Ngày | Chủ đề | Nhóm | Ý chính | Trạng thái | Thư mục |
+|---|---|---|---|---|---|
+| 2026-12-29 | Đi bộ nhẹ sau bữa ăn | Vận động phù hợp | Vận động sớm sau ăn giúp đường huyết tăng ít hơn; bắt đầu 5–10 phút | BẢN NHÁP | noi-dung/2026-12-29/ |
