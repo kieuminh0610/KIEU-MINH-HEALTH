@@ -1,6 +1,6 @@
-# Giữ giờ ngủ, giờ dậy đều đặn: bộ nội dung chờ duyệt
+# Giữ giờ ngủ, giờ dậy đều đặn: bộ nội dung
 
-Ngày 30/12/2026. Trạng thái: **BẢN NHÁP, chưa đăng ở đâu**. Nội dung giáo dục sức khỏe, không thay thế tư vấn của bác sĩ.
+Ngày 30/12/2026. Trạng thái: **BÀI VIẾT ĐÃ DUYỆT ngày 30/12/2026, chưa đăng ở đâu**. Video chưa duyệt, đang chờ giọng hát. Nội dung giáo dục sức khỏe, không thay thế tư vấn của bác sĩ.
 
 ## Tiêu đề
 
