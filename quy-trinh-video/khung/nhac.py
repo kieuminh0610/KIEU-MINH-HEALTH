@@ -94,6 +94,8 @@ for l in J['loi']:
     k = KIEU[l['o']][0]; t0 = l['o'] * BAR
     for x, d, m, _ in l['not']: add('gd', t0 + x * BT, giai_dieu(m, d * BT, k), .26 if k == 'san' else .22)
     subs.append({'a': round(t0 + l['not'][0][0] * BT, 3), 'b': round(t0 + (l['not'][-1][0] + l['not'][-1][1]) * BT - .03, 3), 'w': [[round(t0 + q[0] * BT, 3), q[3]] for q in l['not']]})
+for l in J.get('giai_dieu', []):  # giai điệu không lời, không hiện phụ đề: [phách, độ dài, nốt]
+    for x, d, m in l['not']: add('gd', l['o'] * BAR + x * BT, giai_dieu(m, d * BT, KIEU[l['o']][0]), .2)
 for a, b in zip(subs, subs[1:]): a['b'] = min(a['b'], b['a'] - .02)
 json.dump({'thoi_luong': DUR, 'bpm': J['bpm'], 'o_nhip': BAR, 'kieu': [[k, m] for k, m, _ in KIEU], 'loi': subs}, open(f'{OUT}/loi.json', 'w'), ensure_ascii=False)
 ts = lambda t: (lambda ms: f"{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02},{ms%1000:03}")(round(t * 1000))
