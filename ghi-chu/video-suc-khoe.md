@@ -1,6 +1,6 @@
 # Ghi chú: video sức khỏe cho Facebook, TikTok, YouTube
 
-Cập nhật: 2026-12-29. Đọc tệp này trước khi làm video. Repo công khai: không ghi thông tin cá nhân.
+Cập nhật: 2026-12-30. Đọc tệp này trước khi làm video. Repo công khai: không ghi thông tin cá nhân.
 
 ## Phong cách chủ kênh đã chọn
 
@@ -16,8 +16,10 @@ Xem `quy-trinh-video/README.md`. Chưa được duyệt đúng video đó thì k
 ## Nhật ký
 
 - 2026-12-29: dựng xong khung làm video và video mẫu đi bộ sau bữa ăn (bản nháp, chưa có giọng hát, chưa đăng). Đã gửi thử bản nháp vào ba kênh qua Buffer rồi xóa; chưa thử đăng thật.
+- 2026-12-30: video đi bộ sau bữa ăn (nhạc không lời, lời bài hát chạy trên hình) được duyệt và đăng thật lần đầu lên Facebook, TikTok qua Buffer.
+- 2026-12-30: Buffer gói miễn phí từ chối tự đăng YouTube, dù vẫn nhận bản nháp. Kênh này phải đăng tay hoặc nâng gói.
+- 2026-12-30: chưa mua Suno trả phí. Bài hát tạo bằng gói miễn phí không được dùng thương mại, nên dùng nhạc tự soạn hoặc tự hát.
 
 ## Còn chờ quyết định
 
-- Trang Facebook nào dùng cho bài sức khỏe.
-- Giọng hát: tự thu hay dùng công cụ tạo nhạc có quyền thương mại.
+- Cách đăng YouTube lâu dài: đăng tay hay nâng gói Buffer.

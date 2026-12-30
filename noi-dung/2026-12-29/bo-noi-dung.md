@@ -1,6 +1,6 @@
 # Đi bộ nhẹ sau bữa ăn: bộ nội dung
 
-Ngày 29/12/2026. Trạng thái: **BÀI VIẾT ĐÃ DUYỆT ngày 29/12/2026, chưa đăng ở đâu**. Video chưa duyệt, đang chờ giọng hát. Nội dung giáo dục sức khỏe, không thay thế tư vấn của bác sĩ.
+Ngày 29/12/2026. Trạng thái: **BÀI VIẾT ĐÃ DUYỆT ngày 29/12/2026, VIDEO ĐÃ DUYỆT ngày 30/12/2026, đã đăng Facebook và TikTok**. YouTube chưa đăng. Nội dung giáo dục sức khỏe, không thay thế tư vấn của bác sĩ.
 
 ## Tiêu đề
 
