@@ -19,6 +19,7 @@ Xem `quy-trinh-video/README.md`. Chưa được duyệt đúng video đó thì k
 - 2026-12-30: video đi bộ sau bữa ăn (nhạc không lời, lời bài hát chạy trên hình) được duyệt và đăng thật lần đầu lên Facebook, TikTok qua Buffer.
 - 2026-12-30: Buffer gói miễn phí từ chối tự đăng YouTube, dù vẫn nhận bản nháp. Kênh này phải đăng tay hoặc nâng gói.
 - 2026-12-30: chưa mua Suno trả phí. Bài hát tạo bằng gói miễn phí không được dùng thương mại, nên dùng nhạc tự soạn hoặc tự hát.
+- 2026-12-30: chủ kênh chọn làm video ngắn mỗi ngày: 20–35 giây, chỉ nhạc, hình và chữ; duyệt một lần 7 video rồi hẹn giờ đăng; YouTube để sau. Video mẫu: `quy-trinh-video/mau/du-rau-moi-ngay/`.
 
 ## Còn chờ quyết định
 

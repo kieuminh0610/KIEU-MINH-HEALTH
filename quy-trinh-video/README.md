@@ -35,3 +35,4 @@ Khung chưa tạo được giọng hát tiếng Việt. Đặt một trong hai f
 Cần Python 3 với numpy, Node.js với Playwright và Chromium, ffmpeg. Trong thư mục này chạy `npm install` một lần để lấy phông chữ.
 
 Video mẫu: `mau/di-bo-sau-an/` (bản nháp, chưa duyệt, chưa đăng).
+Video ngắn 30 giây, chỉ nhạc và chữ: `mau/du-rau-moi-ngay/` (bản nháp). Để `loi` trống và ghi nốt vào `giai_dieu` thì có giai điệu mà không hiện phụ đề.
