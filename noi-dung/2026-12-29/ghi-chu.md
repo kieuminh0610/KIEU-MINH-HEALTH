@@ -17,4 +17,4 @@ Cập nhật: 2026-12-30. Trạng thái: **bài viết và video đã duyệt; �
 
 ## Còn chờ
 
-- Bài hát tạo bằng Suno, gói trả phí để có quyền thương mại.
+- Đăng video lên YouTube (đăng tay, vì Buffer gói miễn phí không tự đăng YouTube).
