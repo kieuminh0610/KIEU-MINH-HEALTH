@@ -7,3 +7,4 @@ Cập nhật: 2027-01-01. Trạng thái: **bản nháp, chưa duyệt, chưa đ�
 - Không viết "bé khóc không vì đói": WHO và UNICEF coi khóc là dấu hiệu đói muộn.
 - Không chê sữa công thức; luôn có câu về bổ sung sữa khi có chỉ định.
 - Sách có bản quyền, không đưa toàn văn vào repo công khai này.
+- Chủ kênh muốn video mỗi ngày thật đơn giản: một thông điệp nhỏ cho các mẹ, nhạc nhẹ tự tạo, không dùng Suno. Video mẫu: `quy-trinh-video/mau/sua-non-ngay-dau/`, 5 cảnh, 33 giây, chưa duyệt.
